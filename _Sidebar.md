@@ -1,6 +1,7 @@
 **[Granary](Home)**
 
 **Getting started**
+- [Live demo](https://granary-demo.pages.dev)
 - [Installation](Installation)
 - [First Steps](First-Steps)
 - [FAQ](FAQ)

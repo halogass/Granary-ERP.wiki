@@ -23,6 +23,9 @@ OR Apache-2.0.
 
 ![The Granary dashboard after sign-in](images/home-dashboard.png)
 
+**Try it first:** the [live demo](https://granary-demo.pages.dev) runs in your browser with sample data. You can click
+through every module and apply Nary's cards. Nothing is saved, and its AI chat gives a scripted answer.
+
 ---
 
 ## Where to start
